@@ -4,7 +4,7 @@ How Playfair decides whether a call was right. The record never changes after th
 
 ## ✅ The bar
 
-A call counts as **correct** when the price moves **≥ 5% in the called direction within one week** of the call.
+A call counts as **correct** when the price moves **≥ ????% in the called direction within one week** of the call.
 
 - Bullish / Long: price up ≥ ????% within ???? days.
 - Bearish / Short: price down ≥ ????% within ???? days.
