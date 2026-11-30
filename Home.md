@@ -1,4 +1,7 @@
-Welcome to the playfair-open-api wiki!
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Playfair-Technologies/playfair-open-api/main/assets/prediction-tracker.svg" width="860" alt="Playfair prediction tracker — live scored calls">
+</p>
+
 <p align="center">
   <img src="https://raw.githubusercontent.com/Playfair-Technologies/playfair-open-api/main/assets/playfair-logo-black.png" width="220" alt="Playfair">
 </p>
